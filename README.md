@@ -1,7 +1,7 @@
 # Mingran Kong
 
 PhD student at the University of Cambridge, working on first-principles
-electronic-structure methods and machine learning for materials.
+condensed matter methods and machine learning for materials.
 
 Physics · C++ · Parallel Computing · Machine Learning
 [Personal website](https://ed4everu.github.io/)
